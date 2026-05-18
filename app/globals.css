@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/* ──────────────────────────────────────────────────────────────
+   Care Assist Kerala — brand design system (Tailwind v4 @theme)
+   Deep teal #0d4d44 · Gold #cfa033 · Serif display
+   ────────────────────────────────────────────────────────────── */
+@theme {
+  --color-brand-50: #eef6f4;
+  --color-brand-100: #d6e9e4;
+  --color-brand-200: #aed4cb;
+  --color-brand-300: #7bb6aa;
+  --color-brand-400: #3f8a7c;
+  --color-brand-500: #0e5a50;
+  --color-brand-600: #0d4d44;
+  --color-brand-700: #0b4239;
+  --color-brand-800: #093730;
+  --color-brand-900: #072c26;
+
+  --color-accent-400: #e2bd57;
+  --color-accent-500: #cfa033;
+  --color-accent-600: #b8890f;
+  --color-accent-700: #94700d;
+
+  --color-cream: #f8f6f1;
+  --color-ink: #1f2a28;
+
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    background: #ffffff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+
+@layer components {
+  .section {
+    @apply mx-auto w-full max-w-6xl px-6;
+  }
+}
