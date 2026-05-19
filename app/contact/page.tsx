@@ -66,8 +66,14 @@ export default function ContactPage() {
     {
       icon: "mail" as const,
       label: "Email",
-      value: site.email,
-      href: site.emailHref,
+      value: site.emails[0].address,
+      href: site.emails[0].href,
+    },
+    {
+      icon: "mail" as const,
+      label: "Email",
+      value: site.emails[1].address,
+      href: site.emails[1].href,
     },
     {
       icon: "pin" as const,
@@ -95,7 +101,7 @@ export default function ContactPage() {
             </p>
             <ul className="mt-8 space-y-6">
               {details.map((d) => (
-                <li key={d.label}>
+                <li key={d.value}>
                   <a
                     href={d.href}
                     target={d.icon !== "phone" ? "_blank" : undefined}

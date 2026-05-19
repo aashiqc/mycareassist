@@ -62,8 +62,7 @@ export default function Footer() {
     {
       icon: "mail" as const,
       label: "Email",
-      value: site.email,
-      href: site.emailHref,
+      links: site.emails,
     },
     {
       icon: "pin" as const,
@@ -92,7 +91,19 @@ export default function Footer() {
                   <p className="text-base font-bold text-accent-400">
                     {item.label}
                   </p>
-                  {item.href ? (
+                  {"links" in item && item.links ? (
+                    <div className="mt-1 flex flex-col gap-0.5">
+                      {item.links.map((l) => (
+                        <a
+                          key={l.address}
+                          href={l.href}
+                          className="text-sm leading-relaxed text-white/85 transition-colors hover:text-white"
+                        >
+                          {l.address}
+                        </a>
+                      ))}
+                    </div>
+                  ) : "href" in item && item.href ? (
                     <a
                       href={item.href}
                       target={item.icon === "pin" ? "_blank" : undefined}

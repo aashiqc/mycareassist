@@ -15,8 +15,14 @@ export const site = {
   phone: "+91 82818 63328",
   phoneHref: "tel:+918281863328",
   whatsappHref: "https://wa.me/918281863328",
-  email: "careassistkerala@gmail.com",
-  emailHref: "mailto:careassistkerala@gmail.com",
+  // Primary inbox (used for form follow-ups / metadata)
+  email: "info@mycareassist.in",
+  emailHref: "mailto:info@mycareassist.in",
+  // All published contact addresses, rendered in footer + contact page
+  emails: [
+    { address: "info@mycareassist.in", href: "mailto:info@mycareassist.in" },
+    { address: "danish@mycareassist.in", href: "mailto:danish@mycareassist.in" },
+  ],
   address: {
     line1: "II - 1162 City Mall",
     line2: "East Eleri, Chittarikkal",
