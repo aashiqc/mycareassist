@@ -12,9 +12,9 @@ export const site = {
     "Professional, compassionate home care services in Chittarikkal, Kasaragod — trusted caregivers for elderly and patient care, available 24/7.",
   url: "https://careassistkerala.example.com",
   regNo: "KD 178/19",
-  phone: "+91 92074 94174",
-  phoneHref: "tel:+919207494174",
-  whatsappHref: "https://wa.me/919207494174",
+  phone: "+91 82818 63328",
+  phoneHref: "tel:+918281863328",
+  whatsappHref: "https://wa.me/918281863328",
   email: "careassistkerala@gmail.com",
   emailHref: "mailto:careassistkerala@gmail.com",
   address: {
