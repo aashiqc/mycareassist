@@ -70,12 +70,6 @@ export default function ContactPage() {
       href: site.emails[0].href,
     },
     {
-      icon: "mail" as const,
-      label: "Email",
-      value: site.emails[1].address,
-      href: site.emails[1].href,
-    },
-    {
       icon: "pin" as const,
       label: "Address",
       value: `${site.address.line1}, ${site.address.line2}, ${site.address.line3}`,

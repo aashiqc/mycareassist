@@ -21,7 +21,6 @@ export const site = {
   // All published contact addresses, rendered in footer + contact page
   emails: [
     { address: "info@mycareassist.in", href: "mailto:info@mycareassist.in" },
-    { address: "danish@mycareassist.in", href: "mailto:danish@mycareassist.in" },
   ],
   address: {
     line1: "II - 1162 City Mall",
